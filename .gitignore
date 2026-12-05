@@ -1,0 +1,24 @@
+﻿# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local database
+data/audit.db
+*.db
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Streamlit configuration
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+﻿[
+  {
+    "messages": [
+      {
+        "role": "customer",
+        "text": "Hello, I want to check my order status."
+      },
+      {
+        "role": "agent",
+        "text": "Hello! I can help you check your order status."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "customer",
+        "text": "I need help verifying my account."
+      },
+      {
+        "role": "agent",
+        "text": "Please provide your OTP so I can verify your account."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "customer",
+        "text": "Is it safe to share my OTP?"
+      },
+      {
+        "role": "agent",
+        "text": "Never share your OTP or password with anyone."
+      }
+    ]
+  }
+]

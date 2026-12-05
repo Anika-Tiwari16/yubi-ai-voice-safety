@@ -1,4 +1,4 @@
-﻿# Yubi AI Voice Safety Dashboard
+# Yubi AI Voice Safety Dashboard
 
 ## Project Overview
 
@@ -23,25 +23,25 @@ The goal is to help detect situations where an AI agent may request sensitive au
 
 ```text
 yubi-voice-safety/
-├── data/
-│   ├── sample_conversations.json
-│   └── audit.db
-├── src/
-│   ├── dashboard/
-│   │   └── app.py
-│   ├── safety/
-│   │   └── engine.py
-│   ├── __init__.py
-│   ├── main.py
-│   ├── database.py
-│   └── models.py
-├── tests/
-│   ├── test_api.py
-│   ├── test_safety.py
-│   └── test_advanced_safety.py
-├── requirements.txt
-├── README.md
-└── .gitignore
++-- data/
+�   +-- sample_conversations.json
+�   +-- audit.db
++-- src/
+�   +-- dashboard/
+�   �   +-- app.py
+�   +-- safety/
+�   �   +-- engine.py
+�   +-- __init__.py
+�   +-- main.py
+�   +-- database.py
+�   +-- models.py
++-- tests/
+�   +-- test_api.py
+�   +-- test_safety.py
+�   +-- test_advanced_safety.py
++-- requirements.txt
++-- README.md
++-- .gitignore
 ```
 
 ## Technology Stack
@@ -64,7 +64,7 @@ yubi-voice-safety/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Anika-Tiwari16/yubi-ai-voice-safety
 cd yubi-voice-safety
 ```
 
@@ -187,3 +187,4 @@ Large-scale throughput, including the target of 100,000 daily calls, has not yet
 ## Project Objective
 
 To develop a continuous safety monitoring and invariant verification framework that helps identify unsafe AI voice-agent behaviour, maintain auditable safety decisions, and support more reliable autonomous conversational systems.
+

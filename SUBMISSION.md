@@ -19,6 +19,7 @@ The application uses a modular Python architecture:
 - **Pytest:** Validates API behaviour and safety detection rules.
 
 The workflow is:
+
 Customer / Agent Conversation
              |
              v

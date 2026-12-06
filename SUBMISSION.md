@@ -20,6 +20,7 @@ The application uses a modular Python architecture:
 
 The workflow is:
 
+```text
 Customer / Agent Conversation
              |
              v
@@ -44,7 +45,8 @@ Customer / Agent Conversation
         |
         v
  Streamlit Dashboard
- 
+```
+
 Conversation Input → API Validation → Safety Engine → Risk Assessment → Audit Database → Dashboard.
 
 ## 3. Invariant Design and Detection Strategy

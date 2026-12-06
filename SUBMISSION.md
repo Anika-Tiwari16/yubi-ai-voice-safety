@@ -19,7 +19,31 @@ The application uses a modular Python architecture:
 - **Pytest:** Validates API behaviour and safety detection rules.
 
 The workflow is:
-
+Customer / Agent Conversation
+             |
+             v
+       FastAPI Endpoint
+             |
+             v
+      Pydantic Validation
+             |
+             v
+        Safety Engine
+             |
+             v
+      Invariant Checking
+             |
+             v
+        Risk Scoring
+             |
+        +----+----+
+        |         |
+        v         v
+   SQLite DB   API Response
+        |
+        v
+ Streamlit Dashboard
+ 
 Conversation Input → API Validation → Safety Engine → Risk Assessment → Audit Database → Dashboard.
 
 ## 3. Invariant Design and Detection Strategy
@@ -35,6 +59,8 @@ The safety engine checks for potentially unsafe behaviours, including:
 The current implementation uses predefined regular-expression and pattern-matching rules. Detected violations include severity, risk points, message index, description, and the associated invariant.
 
 Customer messages are excluded from agent-behaviour violation detection. Safe security warnings are also handled using targeted pattern checks to reduce false positives.
+
+When a configured safety violation is detected, the system assigns an unsafe decision (FAIL_CLOSED) and records the associated risk information for auditing.
 
 ## 4. Implementation and Execution
 

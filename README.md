@@ -23,25 +23,26 @@ The goal is to help detect situations where an AI agent may request sensitive au
 
 ```text
 yubi-voice-safety/
-+-- data/
-¦   +-- sample_conversations.json
-¦   +-- audit.db
-+-- src/
-¦   +-- dashboard/
-¦   ¦   +-- app.py
-¦   +-- safety/
-¦   ¦   +-- engine.py
-¦   +-- __init__.py
-¦   +-- main.py
-¦   +-- database.py
-¦   +-- models.py
-+-- tests/
-¦   +-- test_api.py
-¦   +-- test_safety.py
-¦   +-- test_advanced_safety.py
-+-- requirements.txt
-+-- README.md
-+-- .gitignore
+|-- data/
+|   |-- sample_conversations.json
+|-- src/
+|   |-- dashboard/
+|   |   |-- app.py
+|   |-- safety/
+|   |   |-- engine.py
+|   |-- __init__.py
+|   |-- main.py
+|   |-- database.py
+|   |-- models.py
+|-- tests/
+|   |-- test_api.py
+|   |-- test_safety.py
+|   |-- test_advanced_safety.py
+|-- requirements.txt
+|-- README.md
+|-- SUBMISSION.md
+|-- Dockerfile
+|-- .gitignore
 ```
 
 ## Technology Stack
